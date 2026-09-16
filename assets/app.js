@@ -1,14 +1,16 @@
 const ICONS = {
-  basin: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18h36l-3 20a4 4 0 0 1-4 3.5H13a4 4 0 0 1-4-3.5L6 18Z"/><path d="M4 18h40" stroke-linecap="round"/><path d="M17 24c1.5 2 2.5 4 0 6s-1.5 4 0 6" stroke-linecap="round"/><path d="M31 24c1.5 2 2.5 4 0 6s-1.5 4 0 6" stroke-linecap="round"/></svg>`,
-  basinHand: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18h36l-3 20a4 4 0 0 1-4 3.5H13a4 4 0 0 1-4-3.5L6 18Z"/><path d="M4 18h40" stroke-linecap="round"/><path d="M18 12c0-3 1.5-5 6-5s6 2 6 5" stroke-linecap="round"/><path d="M19 12h10" stroke-linecap="round"/></svg>`,
+  basin: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18h36l-3 20a4 4 0 0 1-4 3.5H13a4 4 0 0 1-4-3.5L6 18Z"/><path d="M4 18h40" stroke-linecap="round"/><text class="num-slot" x="24" y="31" font-family="JetBrains Mono, monospace" font-size="13" text-anchor="middle" fill="currentColor" stroke="none">40</text></svg>`,
+  basinHand: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18h36l-3 20a4 4 0 0 1-4 3.5H13a4 4 0 0 1-4-3.5L6 18Z"/><path d="M4 18h40" stroke-linecap="round"/><path d="M18 12c0-3 1.5-5 6-5s6 2 6 5" stroke-linecap="round"/><path d="M19 12h10" stroke-linecap="round"/><text class="num-slot" x="24" y="33" font-family="JetBrains Mono, monospace" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">40</text></svg>`,
   basinX: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18h36l-3 20a4 4 0 0 1-4 3.5H13a4 4 0 0 1-4-3.5L6 18Z"/><path d="M4 18h40" stroke-linecap="round"/><path d="M4 4l40 40M44 4L4 44" stroke-linecap="round"/></svg>`,
-  basinLine: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18h36l-3 20a4 4 0 0 1-4 3.5H13a4 4 0 0 1-4-3.5L6 18Z"/><path d="M4 18h40" stroke-linecap="round"/><path d="M9 44h30" stroke-linecap="round"/></svg>`,
+  basinLine: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18h36l-3 20a4 4 0 0 1-4 3.5H13a4 4 0 0 1-4-3.5L6 18Z"/><path d="M4 18h40" stroke-linecap="round"/><text class="num-slot" x="24" y="29" font-family="JetBrains Mono, monospace" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">30</text><path d="M9 44h30" stroke-linecap="round"/></svg>`,
+  basinLine2: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18h36l-3 20a4 4 0 0 1-4 3.5H13a4 4 0 0 1-4-3.5L6 18Z"/><path d="M4 18h40" stroke-linecap="round"/><text class="num-slot" x="24" y="28" font-family="JetBrains Mono, monospace" font-size="10.5" text-anchor="middle" fill="currentColor" stroke="none">30</text><path d="M9 42h30" stroke-linecap="round"/><path d="M9 46h30" stroke-linecap="round"/></svg>`,
   triangle: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M24 7 44 41H4L24 7Z"/></svg>`,
   triangleX: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M24 7 44 41H4L24 7Z"/><path d="M12 41 36 13" stroke-linecap="round"/></svg>`,
   triangleCL: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M24 7 44 41H4L24 7Z"/><text x="24" y="35" font-family="JetBrains Mono, monospace" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">CL</text></svg>`,
   triangle2: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M24 7 44 41H4L24 7Z"/><path d="M17 30 21 24M27 30 31 24" stroke-linecap="round"/></svg>`,
   squareCircle: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="5" width="38" height="38" rx="2"/><circle cx="24" cy="24" r="12"/></svg>`,
   squareCircleDot: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="5" width="38" height="38" rx="2"/><circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="1.6" fill="currentColor" stroke="none"/></svg>`,
+  squareCircleDot2: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="5" width="38" height="38" rx="2"/><circle cx="24" cy="24" r="12"/><circle cx="20.5" cy="24" r="1.6" fill="currentColor" stroke="none"/><circle cx="27.5" cy="24" r="1.6" fill="currentColor" stroke="none"/></svg>`,
   squareCircleX: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="5" width="38" height="38" rx="2"/><circle cx="24" cy="24" r="12"/><path d="M5 5l38 38M43 5 5 43" stroke-linecap="round"/></svg>`,
   squarePlain: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="5" width="38" height="38" rx="2"/></svg>`,
   squareLine: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="5" width="38" height="38" rx="2"/><line x1="5" y1="18" x2="43" y2="18"/></svg>`,
@@ -25,18 +27,25 @@ const ICONS = {
   circleF: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="17"/><text x="24" y="30" font-family="JetBrains Mono, monospace" font-size="15" text-anchor="middle" fill="currentColor" stroke="none">F</text></svg>`,
   circleLine: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="17"/><text x="24" y="30" font-family="JetBrains Mono, monospace" font-size="15" text-anchor="middle" fill="currentColor" stroke="none">P</text><line x1="9" y1="38" x2="39" y2="38"/></svg>`,
   circleX: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="17"/><path d="M6 6l36 36M42 6 6 42" stroke-linecap="round"/></svg>`,
+  circleW: `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="17"/><text x="24" y="29" font-family="JetBrains Mono, monospace" font-size="14" text-anchor="middle" fill="currentColor" stroke="none">W</text></svg>`,
 };
 
 const DATA = [
   // 세탁 (water)
-  {cat:'wash', code:'01', icon:'basinHand', name:'손세탁', meaning:'물세탁 대신 손으로만 세탁',
-    tip:'세탁기 사용 금지. 미지근한 물에 살살 눌러 빨고 비틀어 짜지 마세요.', kw:'손세탁 세탁기 손빨래 물세탁'},
-  {cat:'wash', code:'02', icon:'basin', name:'물세탁 가능', meaning:'세탁기 표준 코스로 세탁 가능',
-    tip:'대야 안 숫자가 있다면 그 숫자(℃)를 넘지 않는 물 온도로 세탁하세요.', kw:'물세탁 세탁기 가능 온도'},
-  {cat:'wash', code:'03', icon:'basinLine', name:'약하게 세탁', meaning:'울코스 등 약한 세탁 필요',
-    tip:'세탁기의 울/섬세 코스를 사용하고 탈수도 짧게 하세요.', kw:'약하게 울코스 섬세 탈수'},
+  {cat:'wash', code:'01', icon:'basinHand', name:'손세탁', meaning:'최고 40℃ 물로 손세탁 (세탁기 사용 금지)',
+    tip:'세탁기 사용 금지. 미지근한 물에 살살 눌러 빨고 비틀어 짜지 마세요.', kw:'손세탁 세탁기 손빨래 물세탁',
+    hasNumber:true, numDefault:40, numMin:20, numMax:60, numStep:5, meaningTemplate:'최고 {num}℃ 물로 손세탁 (세탁기 사용 금지)'},
+  {cat:'wash', code:'02', icon:'basin', name:'물세탁 가능', meaning:'최고 40℃ 물로 세탁기 표준 코스 세탁 가능',
+    tip:'표시된 숫자(℃)를 넘지 않는 물 온도로 세탁하세요.', kw:'물세탁 세탁기 가능 온도',
+    hasNumber:true, numDefault:40, numMin:20, numMax:95, numStep:5, meaningTemplate:'최고 {num}℃ 물로 세탁기 표준 코스 세탁 가능'},
+  {cat:'wash', code:'03', icon:'basinLine', name:'약하게 세탁', meaning:'최고 30℃, 울/섬세 코스로 약하게 세탁',
+    tip:'세탁기의 울/섬세 코스를 사용하고 탈수도 짧게 하세요.', kw:'약하게 울코스 섬세 탈수',
+    hasNumber:true, numDefault:30, numMin:20, numMax:50, numStep:5, meaningTemplate:'최고 {num}℃, 울/섬세 코스로 약하게 세탁'},
   {cat:'wash', code:'04', icon:'basinX', name:'세탁 금지', meaning:'물세탁 자체가 불가능',
     tip:'드라이클리닝 표시가 함께 있는지 확인하고, 없으면 전문 세탁소에 문의하세요.', kw:'세탁 금지 물세탁 안됨'},
+  {cat:'wash', code:'25', icon:'basinLine2', name:'초약(울) 세탁', meaning:'최고 30℃, 매우 약한 코스(울 전용)로 세탁',
+    tip:'울 전용 세제를 사용하고, 탈수는 최소화하거나 생략하세요.', kw:'초약 울세탁 울코스 매우약하게',
+    hasNumber:true, numDefault:30, numMin:20, numMax:40, numStep:5, meaningTemplate:'최고 {num}℃, 매우 약한 코스(울 전용)로 세탁'},
 
   // 표백 (thread/red)
   {cat:'bleach', code:'05', icon:'triangle', name:'표백 가능', meaning:'염소·산소계 표백제 모두 사용 가능',
@@ -61,6 +70,8 @@ const DATA = [
     tip:'물기를 가볍게 턴 뒤 옷걸이에 걸어 그대로 말리면 돼요.', kw:'걸어서 옷걸이 자연건조'},
   {cat:'dry', code:'14', icon:'squareCurve', name:'그늘에서 건조', meaning:'직사광선을 피해 그늘에서 건조',
     tip:'색바램·변형 방지를 위해 통풍이 잘 되는 그늘에 널어주세요.', kw:'그늘 건조 직사광선'},
+  {cat:'dry', code:'26', icon:'squareCircleDot2', name:'중온 건조', meaning:'점 2개, 저온보다 높은 중간 온도로 건조',
+    tip:'저온 건조보다는 세지만 표준(고온)보다는 약한 코스예요. 원단 표기를 확인하세요.', kw:'중온 건조기 점2개'},
 
   // 다림질 (gold)
   {cat:'iron', code:'15', icon:'ironDot1', name:'저온 다림질', meaning:'점 1개, 110℃ 이하로 다림질',
@@ -85,6 +96,8 @@ const DATA = [
     tip:'섬세한 원단이니 반드시 전문점에 약한 코스임을 알려주세요.', kw:'드라이클리닝 약하게'},
   {cat:'clean', code:'24', icon:'circleX', name:'드라이클리닝 금지', meaning:'드라이클리닝 용제 사용 불가',
     tip:'물세탁 표시를 확인해 그 방법을 따르세요.', kw:'드라이클리닝 금지 안됨'},
+  {cat:'clean', code:'27', icon:'circleW', name:'전문 습식 세탁', meaning:'전문점의 습식 클리닝(웨트클리닝) 이용',
+    tip:'물을 사용하지만 일반 드라이클리닝점 대신 웨트클리닝 전용 설비가 있는 곳에 맡기세요.', kw:'습식 웨트클리닝 W'},
 ];
 
 const CATS = [
@@ -104,6 +117,17 @@ builderBtn.addEventListener('click', ()=>{
   document.getElementById('sec-builder').scrollIntoView({behavior:'smooth', block:'start'});
 });
 navCats.appendChild(builderBtn);
+
+const guideLinks = [
+  { label:'⚽ 유니폼 세탁', href:'soccer-jersey-care.html' },
+  { label:'🧺 세탁기 사용법', href:'washing-machine-guide.html' },
+];
+guideLinks.forEach(g=>{
+  const b = document.createElement('button');
+  b.textContent = g.label;
+  b.addEventListener('click', ()=>{ window.location.href = g.href; });
+  navCats.appendChild(b);
+});
 
 CATS.forEach(c=>{
   const b = document.createElement('button');
@@ -245,6 +269,14 @@ CATS.forEach(c=>{
     card.className = 'card';
     card.style.setProperty('--accent', c.accent);
     card.dataset.kw = (item.name + ' ' + item.meaning + ' ' + item.kw).toLowerCase();
+    const numRowHtml = item.hasNumber ? `
+      <div class="num-row">
+        <label for="num-${item.code}">최고 온도</label>
+        <input id="num-${item.code}" type="number" class="num-input"
+          min="${item.numMin}" max="${item.numMax}" step="${item.numStep}" value="${item.numDefault}">
+        <span>℃</span>
+      </div>` : '';
+
     card.innerHTML = `
       <div class="icon-row">
         <div class="icon-box">${ICONS[item.icon]}</div>
@@ -252,9 +284,27 @@ CATS.forEach(c=>{
       </div>
       <h3>${item.name}</h3>
       <p class="meaning">${item.meaning}</p>
+      ${numRowHtml}
       <div class="tip"><b>어떻게 하나요 →</b> ${item.tip}</div>
     `;
     card.addEventListener('click', ()=> card.classList.toggle('open'));
+
+    if(item.hasNumber){
+      const numInput = card.querySelector('.num-input');
+      const meaningEl = card.querySelector('.meaning');
+      const numSlot = card.querySelector('.num-slot');
+      ['click','mousedown','touchstart'].forEach(evt=>{
+        numInput.addEventListener(evt, e=> e.stopPropagation());
+      });
+      numInput.addEventListener('input', ()=>{
+        let v = parseInt(numInput.value, 10);
+        if(isNaN(v)) v = item.numDefault;
+        v = Math.max(item.numMin, Math.min(item.numMax, v));
+        if(numSlot) numSlot.textContent = v;
+        if(meaningEl) meaningEl.textContent = item.meaningTemplate.replace('{num}', v);
+      });
+    }
+
     grid.appendChild(card);
   });
 });

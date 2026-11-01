@@ -128,38 +128,6 @@ const CATS = [
   {id:'clean',  label:'드라이클리닝', accent:'var(--water)'},
 ];
 
-const navCats = document.getElementById('navCats');
-
-const builderBtn = document.createElement('button');
-builderBtn.textContent = '🏷 라벨 조합';
-builderBtn.dataset.cat = 'builder';
-builderBtn.addEventListener('click', ()=>{
-  document.getElementById('sec-builder').scrollIntoView({behavior:'smooth', block:'start'});
-});
-navCats.appendChild(builderBtn);
-
-const guideLinks = [
-  { label:'🧦 자주 하는 세탁법', href:'common-laundry-methods.html' },
-  { label:'⚽ 유니폼 세탁', href:'soccer-jersey-care.html' },
-  { label:'🧺 세탁기 사용법', href:'washing-machine-guide.html' },
-];
-guideLinks.forEach(g=>{
-  const b = document.createElement('button');
-  b.textContent = g.label;
-  b.addEventListener('click', ()=>{ window.location.href = g.href; });
-  navCats.appendChild(b);
-});
-
-CATS.forEach(c=>{
-  const b = document.createElement('button');
-  b.textContent = c.label;
-  b.dataset.cat = c.id;
-  b.addEventListener('click', ()=>{
-    document.getElementById('sec-'+c.id).scrollIntoView({behavior:'smooth', block:'start'});
-  });
-  navCats.appendChild(b);
-});
-
 const main = document.getElementById('main');
 
 /* ---------- COMBO BUILDER ---------- */
@@ -407,7 +375,7 @@ searchInput.addEventListener('input', ()=>{
 
 // active nav highlight on scroll
 const sections = Array.from(document.querySelectorAll('section.cat'));
-const navButtons = Array.from(navCats.querySelectorAll('button'));
+const navButtons = Array.from(document.querySelectorAll('nav.menu a[data-cat]'));
 const io = new IntersectionObserver((entries)=>{
   entries.forEach(en=>{
     if(en.isIntersecting){

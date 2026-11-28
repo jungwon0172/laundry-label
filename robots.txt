@@ -31,4 +31,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://DOMAIN/sitemap.xml
+Sitemap: https://laundry-label.vercel.app/sitemap.xml

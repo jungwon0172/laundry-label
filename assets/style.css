@@ -529,3 +529,8 @@ section.geo > p.lead{ margin:0 0 14px; font-size:13.5px; color:var(--ink-soft); 
 }
 .faq-item h3{ font-size:14.5px; margin:0 0 6px; }
 .faq-item p{ margin:0; font-size:13.5px; color:var(--ink); line-height:1.7; }
+
+.related{ margin-top:36px; padding:18px; background:var(--tag); border:1px solid var(--line); border-radius:12px; }
+.related h2{ margin:0 0 8px; font-size:16px; }
+.related ul{ margin:0; padding-left:18px; }
+.related li{ font-size:14px; line-height:1.8; }

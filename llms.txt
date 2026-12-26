@@ -1,71 +1,94 @@
 # 라벨해독소
 
-> 옷 안쪽 세탁 라벨(케어라벨) 기호를 한글로 해석해주는 무료 참고용 웹 도구. 국제 표준 ISO 3758/GINETEX 기준 기호 34개와 품목별 세탁법을 제공한다.
+> 옷 안쪽 세탁 라벨(케어라벨) 기호를 한글로 해석해주는 무료 웹 도구. 국제 기호 34개, 한국 표준 KS K 0021 기호 59개, 얼룩과 소재별 세탁법을 제공한다.
 
 ## 핵심 요약
 
 - 읽는 순서: 세탁(물통) → 표백(삼각형) → 건조(사각형) → 다림질(다리미) → 전문 세탁(원)
-- 물통 안 숫자 = 최고 세탁 수온(℃), 아래 줄 1개 = 약하게, 2개 = 매우 약하게(울)
+- 물통 안 숫자 = 최고 수온(℃), 아래 줄 1개 = 약하게, 2개 = 매우 약하게
 - 삼각형: 빈 삼각형 = 표백 가능, 빗금 2줄 = 산소계만, X = 금지
-- 사각형+원 = 건조기(점 1개 저온 60℃, 점 2개 표준 80℃, X 금지), 사각형+선 = 자연건조(세로선 걸어서, 가로선 눕혀서, 모서리 사선 = 그늘)
-- 다리미 점 1/2/3개 = 110/150/200℃ 이하, X = 금지
-- 원 안 P = 일반 용제, F = 석유계 용제, W = 전문 습식 세탁, X = 드라이클리닝 금지
+- 사각형+원 = 건조기(점 1개 60℃, 점 2개 80℃), 사각형+선 = 자연건조(세로 걸기, 가로 눕히기, 모서리 사선 그늘, 두 줄 비탈수)
+- 다리미 점 1/2/3개 = 120/160/210℃ 이하(예전 라벨 110/150/200℃)
+- 원 안 P = 퍼클로로에틸렌·석유계, F = 석유계만, W = 전문 습식 세탁
+- 한국식 기호: 세탁기 그림 = 기계 세탁, 해 그림 = 자연건조, 비튼 빨래 = 짜는 방법
 
 ## 페이지
 
-- [기호 찾기·라벨 조합](https://laundry-label.vercel.app/): 기호 검색, 카테고리별 해석, 여러 기호 조합 해석, FAQ
-- [자주 하는 세탁법](https://laundry-label.vercel.app/common-laundry-methods.html): 수건·속옷·니트·이불·운동화·청바지·패딩 등 품목별 세탁법
-- [축구 유니폼 세탁하는 법](https://laundry-label.vercel.app/soccer-jersey-care.html): 폴리에스터·프린팅 유니폼 세탁·건조·다림질
-- [세탁기 사용법](https://laundry-label.vercel.app/washing-machine-guide.html): 코스별 차이, 세제칸, 온도·탈수 기준, 세탁조 청소
-- [소개](https://laundry-label.vercel.app/about.html) / [문의](https://laundry-label.vercel.app/contact.html) / [개인정보처리방침](https://laundry-label.vercel.app/privacy.html) / [이용약관](https://laundry-label.vercel.app/terms.html)
-
-## 기호 목록
-
-### 세탁
-- 손세탁: 최고 40℃ 물로 손세탁 (세탁기 사용 금지)
-- 물세탁 가능: 최고 40℃ 물로 세탁기 표준 코스 세탁 가능
-- 약하게 세탁: 최고 30℃, 울/섬세 코스로 약하게 세탁
-- 세탁 금지: 물세탁 자체가 불가능
-- 초약(울) 세탁: 최고 30℃, 매우 약한 코스(울 전용)로 세탁
-
-### 표백
-- 표백 가능: 염소·산소계 표백제 모두 사용 가능
-- 산소계만 가능: 산소계(비염소계) 표백제만 사용 가능
-- 표백 금지: 모든 종류의 표백제 사용 불가
-
-### 건조
-- 기계건조 가능: 온도 제한 없이 건조기 사용 가능
-- 저온 건조: 점 1개, 저온(최대 60℃ 배기)으로만 건조
-- 중온 건조: 점 2개, 표준(최대 80℃ 배기) 온도로 건조
-- 건조기 금지: 기계건조 절대 불가
-- 걸어서 건조: 옷걸이나 빨랫줄에 걸어 자연건조
-- 평건조: 뉘어서(눕혀서) 건조
-- 젖은 채로 걸어 건조: 짜지 않고 젖은 채로 걸어서 건조 (드립건조)
-- 젖은 채로 눕혀 건조: 짜지 않고 젖은 채로 눕혀서 건조 (드립 평건조)
-- 그늘에서 걸어 건조: 직사광선을 피해 그늘에서 걸어 건조
-- 그늘에서 평건조: 직사광선을 피해 그늘에서 눕혀 건조
-- 그늘에서 젖은 채로 걸어 건조: 그늘에서 짜지 않고 걸어 건조
-- 그늘에서 젖은 채로 눕혀 건조: 그늘에서 짜지 않고 눕혀 건조
-
-### 다림질
-- 저온 다림질: 점 1개, 110℃ 이하로 다림질
-- 중온 다림질: 점 2개, 150℃ 이하로 다림질
-- 고온 다림질: 점 3개, 200℃ 이하로 다림질
-- 스팀 금지: 스팀 없이 드라이로만 다림질
-- 다림질 금지: 어떤 온도로도 다림질 불가
-
-### 드라이클리닝
-- 드라이클리닝 가능: 전문 세탁소의 드라이클리닝 이용
-- P 표준: 퍼클로로에틸렌(P) 등 일반 용제로 표준 세탁
-- P 약하게: 퍼클로로에틸렌(P) 용제로 약하게(짧은 시간·저온) 세탁
-- F 표준: 석유계 용제(F)로 표준 세탁
-- F 약하게: 석유계 용제(F)로 약하게(짧은 시간·저온) 세탁
-- 드라이클리닝 금지: 드라이클리닝 용제 사용 불가
-- W 표준: 전문 습식 세탁(웨트클리닝) 표준 코스
-- W 약하게: 전문 습식 세탁(웨트클리닝)을 약하게
-- W 매우 약하게: 전문 습식 세탁(웨트클리닝)을 매우 약하게
+- [라벨해독소](https://laundry-label.vercel.app/): 세탁 라벨(케어라벨) 기호 34개를 한글로 검색·조합해 해석해요. 물세탁 숫자, 표백 삼각형, 건조기 점 개수, 다림질 온도, 드라이클리닝 P·F·W까지 한눈에.
+- [세탁 기호 사전](https://laundry-label.vercel.app/symbols.html): 국제 세탁 기호 34개와 한국식 짜기 기호 2개를 그림으로 찾아보세요. 기호마다 뜻, 붙는 옷, 어겼을 때 생기는 일을 설명해요.
+- [수건·속옷·니트·패딩 세탁법 총정리](https://laundry-label.vercel.app/common-laundry-methods.html): 수건, 속옷, 니트, 이불, 운동화, 청바지, 패딩 등 품목별 세탁 방법을 정리했어요. 물 온도, 세제, 건조 방법까지 한 번에 확인하세요.
+- [축구 유니폼 세탁하는 법](https://laundry-label.vercel.app/soccer-jersey-care.html): 폴리에스터 축구 유니폼과 번호·로고 프린팅을 손상 없이 세탁하는 법. 뒤집어 세탁, 물 온도, 건조기 금지, 땀냄새 제거까지 단계별로 정리했어요.
+- [세탁기 사용법 완벽 가이드](https://laundry-label.vercel.app/washing-machine-guide.html): 세탁기 코스별 차이, 세제·섬유유연제 넣는 위치, 물 온도와 탈수 세기 기준, 세탁조 청소 주기까지 세탁기 사용법을 쉽게 정리했어요.
+- [흰옷이 누렇게 변했을 때 되돌리는 법](https://laundry-label.vercel.app/yellowed-whites.html): 땀과 피지로 누렇게 변한 흰 티셔츠와 셔츠를 라벨에 맞춰 되돌리는 방법과 다시 누레지지 않게 하는 습관을 정리했어요.
+- [줄어든 니트 늘리는 법과 다시 안 줄게 빠는 법](https://laundry-label.vercel.app/shrunken-knit.html): 세탁기에 돌려 줄어든 울 니트를 어디까지 되돌릴 수 있는지, 컨디셔너로 늘리는 순서와 한계를 알려드려요.
+- [수건에서 쉰내가 날 때 없애는 법](https://laundry-label.vercel.app/towel-smell.html): 빨아도 다시 올라오는 수건 냄새의 원인과 삶지 않고 없애는 순서, 뻣뻣해진 수건 살리는 법이에요.
+- [실내에서 빨래 냄새 없이 빨리 말리는 법](https://laundry-label.vercel.app/indoor-drying.html): 장마철과 겨울에 덜 마른 냄새가 나는 이유와 간격, 바람, 순서로 해결하는 실내 건조 방법이에요.
+- [다른 옷에 물이 들었을 때 하는 일](https://laundry-label.vercel.app/color-bleeding.html): 흰옷이 분홍색이 됐을 때 말리기 전에 해야 할 일과 이염을 막는 분류 방법이에요.
+- [베이킹소다·구연산·과탄산소다는 어떻게 다를까](https://laundry-label.vercel.app/laundry-powders.html): 이름이 비슷해 헷갈리는 세 가지 가루의 역할, 섞으면 안 되는 조합, 옷감별로 써도 되는지를 표로 정리했어요.
+- [락스로 빨래할 때 꼭 지킬 것](https://laundry-label.vercel.app/bleach-safety.html): 염소계 표백제를 써도 되는 옷, 희석과 환기, 함께 쓰면 위험한 세제를 정리했어요.
+- [세제는 얼마나 넣어야 할까](https://laundry-label.vercel.app/detergent-amount.html): 세제를 많이 넣으면 더 더러워지는 이유, 양을 정하는 기준, 가루·액체·캡슐의 차이를 설명해요.
+- [섬유유연제를 넣으면 안 되는 빨래](https://laundry-label.vercel.app/fabric-softener.html): 유연제가 하는 일과 수건, 운동복, 패딩에 쓰면 안 되는 이유, 대신할 방법이에요.
+- [건조기에 넣으면 안 되는 옷 구별법](https://laundry-label.vercel.app/dryer-no.html): 네모와 원 기호로 건조기 가능 여부를 가려내고, 줄어들기 쉬운 옷과 실수했을 때 할 일을 정리했어요.
+- [패딩 집에서 빨아도 될까, 순서와 말리는 법](https://laundry-label.vercel.app/padding-wash.html): 다운 패딩의 라벨을 읽는 법부터 부분 세탁, 세탁기 설정, 깃털 뭉침 푸는 법까지 알려드려요.
+- [세탁소에 맡길 때와 문제가 생겼을 때](https://laundry-label.vercel.app/laundry-shop.html): 맡기기 전 확인할 것, 라벨을 전달하는 말, 옷이 상했을 때 표준약관에서 정한 기준을 정리했어요.
+- [손세탁, 처음이라면 이대로](https://laundry-label.vercel.app/hand-wash-guide.html): 대야 하나로 하는 손세탁 7단계와 옷감별 시간, 물기 빼는 법을 정리했어요.
+- [셔츠 다림질 순서, 10분에 끝내기](https://laundry-label.vercel.app/ironing-shirt.html): 점 개수에 맞는 온도, 칼라부터 몸판까지의 순서, 번들거림과 눌음을 막는 법이에요.
+- [이불·베개 커버는 얼마나 자주 빨까](https://laundry-label.vercel.app/bedding-wash.html): 커버와 속통을 나눠 빠는 주기, 솜과 구스 이불의 차이, 빨래방을 쓸 때 요령을 알려드려요.
+- [세탁기 청소, 검은 찌꺼기가 묻어 나올 때](https://laundry-label.vercel.app/washer-cleaning.html): 빨래에 붙는 검은 조각의 정체와 드럼·통돌이별 청소 순서, 다시 끼지 않게 하는 습관이에요.
+- [계절 옷 넣기 전에 꼭 할 일](https://laundry-label.vercel.app/season-storage.html): 코트, 니트, 패딩을 벌레와 누런 얼룩 없이 보관하는 순서와 소재별 접는 법이에요.
+- [한국식 세탁 기호 59개 뜻과 국제 기호 비교](https://laundry-label.vercel.app/korean-symbols.html): 한국 표준 KS K 0021(2024년 개정)의 세탁 기호 59개를 그림과 함께 정리하고, 국제 기호와 짝지어 비교했어요.
+- [미국·일본 직구 옷 세탁 라벨 읽는 법](https://laundry-label.vercel.app/overseas-labels.html): 점으로 온도를 표시하는 미국 라벨, 국제 기호로 바뀐 일본 라벨을 한국·국제 기호와 비교했어요.
+- [헷갈리는 세탁 기호 8쌍 비교](https://laundry-label.vercel.app/compare-symbols.html): 세로줄과 가로줄, 점 1개와 2개, 밑줄 1개와 2개처럼 비슷해서 틀리기 쉬운 기호를 나란히 놓고 비교했어요.
+- [영어·일본어 세탁 라벨 문구 번역](https://laundry-label.vercel.app/label-phrases.html): Tumble dry low, Do not wring처럼 직구 옷에 자주 나오는 세탁 문구 50개를 한글로 풀었어요.
+- [소재 사전, 옷감 15가지 세탁법](https://laundry-label.vercel.app/fabrics.html): 면, 울, 레이온, 폴리에스터 등 옷감 15가지의 성질과 물 온도, 건조, 다림질 기준을 정리했어요.
+- [세탁 라벨이 없을 때 안전하게 빠는 법](https://laundry-label.vercel.app/no-label.html): 라벨을 잘라냈거나 글씨가 지워졌을 때 소재를 추측하고 가장 안전한 방법을 고르는 순서예요.
+- [라벨을 어기면 옷에 생기는 일 10가지](https://laundry-label.vercel.app/laundry-damage.html): 줄어듦, 물빠짐, 번들거림, 보풀까지 세탁 사고의 원인과 되돌릴 수 있는지를 정리했어요.
+- [혼방 옷 세탁, 면 60 폴리 40이면 어느 쪽에 맞출까](https://laundry-label.vercel.app/blended-fabrics.html): 혼용률을 읽는 법과 두 가지 이상 섞인 옷의 온도, 건조, 표백 기준을 정하는 규칙이에요.
+- [세탁 읽을거리](https://laundry-label.vercel.app/guide.html): 흰옷 누런 때, 줄어든 니트, 수건 냄새, 세탁소 이용까지 세탁 고민을 푸는 글 20편과 라벨 자료 8편을 모았어요.
+- [세탁 용어 풀이](https://laundry-label.vercel.app/glossary.html): 중성세제, 울코스, 평건조, 산소계 표백제처럼 라벨과 세탁 글에 나오는 용어 20개를 쉬운 말로 풀었어요.
+- [얼룩 도우미, 라벨에 맞는 얼룩 빼기](https://laundry-label.vercel.app/stains.html): 커피, 김치, 피, 기름 등 얼룩 12가지를 옷 라벨이 허락하는 방법으로 빼는 순서를 알려드려요.
+- [소개](https://laundry-label.vercel.app/about.html): 라벨해독소는 옷 안쪽 세탁 라벨(케어라벨) 기호를 한글로 쉽게 풀어주는 무료 참고용 웹 도구예요. 서비스 소개와 이용 방법을 안내합니다.
+- [손세탁 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/hand-wash.html): 세탁 라벨의 손세탁 기호는 최고 40℃ 물로 손세탁 (세탁기 사용 금지) 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [물세탁 가능 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/machine-wash.html): 세탁 라벨의 물세탁 가능 기호는 최고 40℃ 물로 세탁기 표준 코스 세탁 가능 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [약하게 세탁 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/gentle-wash.html): 세탁 라벨의 약하게 세탁 기호는 최고 30℃, 울/섬세 코스로 약하게 세탁 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [초약(울) 세탁 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/very-gentle-wash.html): 세탁 라벨의 초약(울) 세탁 기호는 최고 30℃, 매우 약한 코스(울 전용)로 세탁 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [세탁 금지 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/do-not-wash.html): 세탁 라벨의 세탁 금지 기호는 물세탁 자체가 불가능 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [표백 가능 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/bleach.html): 세탁 라벨의 표백 가능 기호는 염소·산소계 표백제 모두 사용 가능 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [산소계만 가능 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/oxygen-bleach-only.html): 세탁 라벨의 산소계만 가능 기호는 산소계(비염소계) 표백제만 사용 가능 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [표백 금지 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/do-not-bleach.html): 세탁 라벨의 표백 금지 기호는 모든 종류의 표백제 사용 불가 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [기계건조 가능 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/tumble-dry.html): 세탁 라벨의 기계건조 가능 기호는 온도 표시 없이 건조기 사용 가능 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [저온 건조 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/tumble-dry-low.html): 세탁 라벨의 저온 건조 기호는 점 1개, 저온(최대 60℃ 배기)으로만 건조 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [중온 건조 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/tumble-dry-medium.html): 세탁 라벨의 중온 건조 기호는 점 2개, 표준(최대 80℃ 배기) 온도로 건조 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [건조기 금지 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/do-not-tumble-dry.html): 세탁 라벨의 건조기 금지 기호는 기계건조 절대 불가 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [걸어서 건조 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/line-dry.html): 세탁 라벨의 걸어서 건조 기호는 옷걸이나 빨랫줄에 걸어 자연건조 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [평건조 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/flat-dry.html): 세탁 라벨의 평건조 기호는 뉘어서(눕혀서) 건조 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [젖은 채로 걸어 건조 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/drip-line-dry.html): 세탁 라벨의 젖은 채로 걸어 건조 기호는 짜지 않고 젖은 채로 걸어서 건조 (드립건조) 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [젖은 채로 눕혀 건조 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/drip-flat-dry.html): 세탁 라벨의 젖은 채로 눕혀 건조 기호는 짜지 않고 젖은 채로 눕혀서 건조 (드립 평건조) 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [그늘에서 걸어 건조 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/shade-line-dry.html): 세탁 라벨의 그늘에서 걸어 건조 기호는 직사광선을 피해 그늘에서 걸어 건조 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [그늘에서 평건조 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/shade-flat-dry.html): 세탁 라벨의 그늘에서 평건조 기호는 직사광선을 피해 그늘에서 눕혀 건조 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [그늘에서 젖은 채로 걸어 건조 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/shade-drip-line-dry.html): 세탁 라벨의 그늘에서 젖은 채로 걸어 건조 기호는 그늘에서 짜지 않고 걸어 건조 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [그늘에서 젖은 채로 눕혀 건조 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/shade-drip-flat-dry.html): 세탁 라벨의 그늘에서 젖은 채로 눕혀 건조 기호는 그늘에서 짜지 않고 눕혀 건조 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [저온 다림질 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/iron-low.html): 세탁 라벨의 저온 다림질 기호는 점 1개, 120℃ 이하로 다림질 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [중온 다림질 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/iron-medium.html): 세탁 라벨의 중온 다림질 기호는 점 2개, 160℃ 이하로 다림질 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [고온 다림질 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/iron-high.html): 세탁 라벨의 고온 다림질 기호는 점 3개, 210℃ 이하로 다림질 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [스팀 금지 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/no-steam.html): 세탁 라벨의 스팀 금지 기호는 120℃ 이하에서 스팀 없이 드라이로만 다림질 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [다림질 금지 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/do-not-iron.html): 세탁 라벨의 다림질 금지 기호는 어떤 온도로도 다림질 불가 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [드라이클리닝 가능 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/dry-clean.html): 세탁 라벨의 드라이클리닝 가능 기호는 전문 세탁소의 드라이클리닝 이용 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [P 표준 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/dry-clean-p.html): 세탁 라벨의 P 표준 기호는 퍼클로로에틸렌(P)·석유계 등 일반 용제로 표준 세탁 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [P 약하게 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/dry-clean-p-gentle.html): 세탁 라벨의 P 약하게 기호는 퍼클로로에틸렌(P)·석유계 용제로 약하게(짧은 시간·저온) 세탁 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [F 표준 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/dry-clean-f.html): 세탁 라벨의 F 표준 기호는 석유계 용제(F)로 표준 세탁 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [F 약하게 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/dry-clean-f-gentle.html): 세탁 라벨의 F 약하게 기호는 석유계 용제(F)로 약하게(짧은 시간·저온) 세탁 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [드라이클리닝 금지 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/do-not-dry-clean.html): 세탁 라벨의 드라이클리닝 금지 기호는 드라이클리닝 용제 사용 불가 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [W 표준 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/wet-clean.html): 세탁 라벨의 W 표준 기호는 전문 습식 세탁(웨트클리닝) 표준 코스 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [W 약하게 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/wet-clean-gentle.html): 세탁 라벨의 W 약하게 기호는 전문 습식 세탁(웨트클리닝)을 약하게 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [W 매우 약하게 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/wet-clean-very-gentle.html): 세탁 라벨의 W 매우 약하게 기호는 전문 습식 세탁(웨트클리닝)을 매우 약하게 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [약하게 짜기 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/wring-gently.html): 세탁 라벨의 약하게 짜기 기호는 손으로는 약하게 짜고, 세탁기는 짧게 탈수 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [짜면 안 됨 기호 뜻과 세탁 방법](https://laundry-label.vercel.app/symbols/do-not-wring.html): 세탁 라벨의 짜면 안 됨 기호는 손으로도 세탁기로도 짜면 안 됨 표시예요. 생김새, 붙는 옷, 지키는 방법과 어겼을 때 생기는 일을 알려드려요.
+- [문의](https://laundry-label.vercel.app/contact.html): 라벨해독소 운영자에게 오류 제보, 기호 추가 요청, 기타 문의를 보내는 방법을 안내합니다.
+- [개인정보처리방침](https://laundry-label.vercel.app/privacy.html): 라벨해독소의 개인정보처리방침과 쿠키·Google 광고(AdSense) 관련 안내입니다.
+- [이용약관](https://laundry-label.vercel.app/terms.html): 라벨해독소 서비스 이용약관과 정보 정확성·광고 관련 안내입니다.
 
 ## 참고
 
-- 실제 세탁 결과는 원단·제조사 표기에 따라 다를 수 있으며, 제품 라벨 문구를 우선한다.
+- 제품 라벨 문구를 우선한다.
 - 문의: yjw2172@naver.com
